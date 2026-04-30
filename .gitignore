@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Logs & runtime output
+*.log
+logs/
+
+# Data & reports (generated at runtime)
+data/
+reports/
+backtest_report.txt
+
+# Environment & secrets
+.env
+*.env
+config/local*.py
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db

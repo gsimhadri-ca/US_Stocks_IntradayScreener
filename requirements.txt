@@ -1,0 +1,29 @@
+# NASDAQ Automated Trading System - Requirements
+# Python 3.8+
+
+# Interactive Brokers API
+ib_insync==0.9.86
+
+# Data Analysis and Numerical Computing
+pandas==2.0.3
+numpy==1.24.3
+
+# Backtesting
+vectorbt==0.26.1
+
+# Technical Analysis (optional, for additional indicators)
+ta-lib==0.4.28
+pandas-ta==0.3.14b0
+
+# Timezone Support
+pytz==2023.3
+
+# Logging and Utilities
+python-dateutil==2.8.2
+
+# Visualization (optional, for analysis)
+matplotlib==3.7.2
+plotly==5.16.1
+
+# Performance optimization (optional)
+numba==0.57.1
